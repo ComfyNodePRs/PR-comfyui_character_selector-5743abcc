@@ -6,7 +6,7 @@
 把本目录放入 `ComfyUI/custom_nodes/` 后重启。
 
 ## 添加角色/动作
-- 编辑 `characters.json` 增加角色，记得写该角色支持的 `actions` 列表  
+- 编辑 `characters.json` 增加角色
 - 编辑 `actions.json` 增加动作，可用 `{character}` 占位符自动替换角色描述
 
 ## 使用
