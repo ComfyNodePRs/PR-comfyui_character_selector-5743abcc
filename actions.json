@@ -1,0 +1,26 @@
+[
+    {
+      "name": "default",
+      "positive": "{character}, masterpiece, best quality, ultra-detailed, illustration"
+    },
+    {
+      "name": "standing",
+      "positive": "{character}, standing, full body, hands on hips, confident pose"
+    },
+    {
+      "name": "sitting",
+      "positive": "{character}, sitting on chair, crossed legs, calm expression"
+    },
+    {
+      "name": "running",
+      "positive": "{character}, dynamic pose, running, wind, motion blur"
+    },
+    {
+      "name": "jumping",
+      "positive": "{character}, jumping, mid-air, happy, energy"
+    },
+    {
+      "name": "holding plush",
+      "positive": "{character}, holding teddy bear, plushie, cute, cozy"
+    }
+  ]
